@@ -1,0 +1,34 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 615501dbe4f3fe94fbf4b564abb10237, type: 3}
+  m_Name: ModConfig
+  m_EditorClassIdentifier: 
+  id: nullshapesModule
+  title: Nullshapes
+  author: eXish
+  description: 'Make out the shapes being shown within an endless set of particles
+    and submit the correct states during a fast paced submission sequence.
+
+
+    Made for the 3rd KTANE Secret Santa event for Ufoencounter.
+
+
+    HTML: https://ktane.timwi.de/HTML/Nullshapes.html
+
+    PDF: https://ktane.timwi.de/PDF/Nullshapes.pdf
+
+
+    Nullshapes (nullshapesModule) v1.0.0
+
+    Module and Concept by eXish'
+  version: 1.0.0
+  outputFolder: build
+  previewImage: {fileID: 2800000, guid: 81c4346fceeb2ed4b9a8e5789a224066, type: 3}
